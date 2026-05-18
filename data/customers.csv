@@ -1,0 +1,7 @@
+id,name,email,age,city,salary
+1,Budi Santoso,budi@email.com,28,Jakarta,8500000
+2,Sari Dewi,,32,Surabaya,12000000
+3,Ahmad Rizki,ahmad@email.com,25,Bandung,7200000
+4,Maya Putri,maya@email.com,-5,Bali,9800000
+5,Doni Kurniawan,doni@email.com,35,,11500000
+6,,invalid-email,29,Medan,6500000
